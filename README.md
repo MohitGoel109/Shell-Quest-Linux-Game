@@ -63,8 +63,14 @@ In ShellQuest you play a **hacker detective** searching a fake computer for clue
 4. Push the branch: `git push origin feature/your-feature`
 5. Open a pull request.
 
-## 👥 Team
+## 👥 Team ByteCraft
+
+B.Tech CSE (AI & ML), Section B, Fourth Year
 
 | Name | Role |
 |---|---|
-| Your name | Your role |
+| Mohit Goel | 👑 Team Leader |
+| Vansh Dhaka | 💻 Member |
+| Kunal Rai | 💻 Member |
+| Ankit Kumar | 💻 Member |
+| Shashikant Bharti | 💻 Member |
